@@ -1,0 +1,28 @@
+
+<div class="min-h-screen bg-white flex">
+
+  <!-- SIDEBAR -->
+  <app-sidebar></app-sidebar>
+
+  <!-- AREA PRINCIPAL -->
+  <div class="flex-1 min-w-0 flex flex-col bg-slate-50">
+
+    <!-- HEADER -->
+    <app-header></app-header>
+
+    <!-- CONTENIDO DINAMICO -->
+    <main class="flex-1 p-6">
+    
+      <router-outlet/>
+      
+      
+    
+    </main>
+
+    <!-- FOOTER -->
+    <app-footer> </app-footer>
+
+  </div>
+
+</div>
+

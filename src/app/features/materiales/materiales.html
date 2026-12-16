@@ -1,0 +1,180 @@
+<p>materiales works!</p>
+
+<div class="space-y-8">
+
+  <!-- ENCABEZADO -->
+  <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div>
+      <h1 class="text-2xl font-bold text-slate-800">Gestión de materiales</h1>
+      <p class="text-sm text-slate-500 mt-1">
+        Administra los materiales y recursos utilizados en los proyectos.
+      </p>
+    </div>
+
+    <button
+      type="button"
+      class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-3 rounded-lg text-sm font-medium">
+      + Nuevo material
+    </button>
+  </section>
+
+  <!-- INDICADORES -->
+  <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Total de materiales</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">245</h2>
+      <p class="text-xs text-blue-600 mt-2">Registrados en inventario</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Disponibles</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">198</h2>
+      <p class="text-xs text-green-600 mt-2">Existencias disponibles</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Stock bajo</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">12</h2>
+      <p class="text-xs text-orange-600 mt-2">Requieren reposición</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Categorías</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">8</h2>
+      <p class="text-xs text-slate-500 mt-2">Tipos de materiales</p>
+    </div>
+
+  </section>
+
+  <!-- INVENTARIO -->
+  <section class="bg-white border border-slate-200 rounded-xl">
+
+    <div class="p-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+      <div>
+        <h2 class="text-lg font-semibold text-slate-800">
+          Inventario de materiales
+        </h2>
+        <p class="text-sm text-slate-500 mt-1">
+          Consulta las existencias y los precios de los materiales.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+        <input
+          type="text"
+          placeholder="Buscar material..."
+          class="px-4 py-2.5 border border-slate-200 rounded-lg text-sm outline-none focus:border-blue-500"
+        />
+
+        <select
+          class="px-4 py-2.5 border border-slate-200 rounded-lg text-sm text-slate-600 outline-none focus:border-blue-500">
+          <option value="">Todas las categorías</option>
+          <option>Construcción</option>
+          <option>Pintura</option>
+          <option>Mobiliario</option>
+          <option>Iluminación</option>
+          <option>Textiles</option>
+          <option>Decoración</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- TABLA -->
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-left">
+
+        <thead class="bg-slate-50 text-slate-500 text-xs uppercase">
+          <tr>
+            <th class="px-6 py-4">Código</th>
+            <th class="px-6 py-4">Material</th>
+            <th class="px-6 py-4">Categoría</th>
+            <th class="px-6 py-4">Unidad</th>
+            <th class="px-6 py-4">Precio unitario</th>
+            <th class="px-6 py-4">Existencia</th>
+            <th class="px-6 py-4">Estado</th>
+            <th class="px-6 py-4 text-center">Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody class="divide-y divide-slate-100">
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">MAT-001</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Pintura blanca</td>
+            <td class="px-6 py-4 text-slate-600">Pintura</td>
+            <td class="px-6 py-4 text-slate-600">Galón</td>
+            <td class="px-6 py-4 text-slate-600">RD$ 850.00</td>
+            <td class="px-6 py-4 text-slate-700">35</td>
+            <td class="px-6 py-4">
+              <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs">Disponible</span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">MAT-002</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Cerámica gris</td>
+            <td class="px-6 py-4 text-slate-600">Construcción</td>
+            <td class="px-6 py-4 text-slate-600">Metro²</td>
+            <td class="px-6 py-4 text-slate-600">RD$ 1,200.00</td>
+            <td class="px-6 py-4 text-slate-700">8</td>
+            <td class="px-6 py-4">
+              <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs">Stock bajo</span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">MAT-003</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Lámpara LED</td>
+            <td class="px-6 py-4 text-slate-600">Iluminación</td>
+            <td class="px-6 py-4 text-slate-600">Unidad</td>
+            <td class="px-6 py-4 text-slate-600">RD$ 950.00</td>
+            <td class="px-6 py-4 text-slate-700">42</td>
+            <td class="px-6 py-4">
+              <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs">Disponible</span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">MAT-004</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Tela decorativa</td>
+            <td class="px-6 py-4 text-slate-600">Textiles</td>
+            <td class="px-6 py-4 text-slate-600">Metro</td>
+            <td class="px-6 py-4 text-slate-600">RD$ 450.00</td>
+            <td class="px-6 py-4 text-slate-700">0</td>
+            <td class="px-6 py-4">
+              <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs">Agotado</span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <div class="px-6 py-4 border-t border-slate-200">
+      <p class="text-xs text-slate-500">
+        Mostrando 4 materiales de ejemplo.
+      </p>
+    </div>
+
+  </section>
+
+</div>

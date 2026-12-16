@@ -1,0 +1,177 @@
+<p>dashboard works!</p>
+
+<div class="space-y-8">
+
+  <!-- TITULO -->
+  <section>
+    <h1 class="text-2xl font-bold text-slate-800">
+      Dashboard
+    </h1>
+    <p class="text-sm text-slate-500 mt-1">
+      Resumen general de la gestión de proyectos de diseño interior.
+    </p>
+  </section>
+
+  <!-- INDICADORES -->
+  <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <p class="text-sm text-slate-500">Total de clientes</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">128</h2>
+      <p class="text-xs text-blue-600 mt-2">Clientes registrados</p>
+    </div>
+
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <p class="text-sm text-slate-500">Proyectos activos</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">24</h2>
+      <p class="text-xs text-green-600 mt-2">En ejecución</p>
+    </div>
+
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <p class="text-sm text-slate-500">Presupuestos</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">36</h2>
+      <p class="text-xs text-orange-600 mt-2">Registrados</p>
+    </div>
+
+    <div class="bg-white rounded-xl border border-slate-200 p-5">
+      <p class="text-sm text-slate-500">Actividades pendientes</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">12</h2>
+      <p class="text-xs text-red-600 mt-2">Requieren seguimiento</p>
+    </div>
+
+  </section>
+
+  <!-- CONTENIDO INFERIOR -->
+  <section class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+
+    <!-- PROYECTOS -->
+    <div class="xl:col-span-2 bg-white rounded-xl border border-slate-200 p-6">
+
+      <div class="flex items-center justify-between mb-6">
+        <div>
+          <h2 class="text-lg font-semibold text-slate-800">
+            Proyectos recientes
+          </h2>
+          <p class="text-sm text-slate-500">
+            Seguimiento de los últimos proyectos registrados.
+          </p>
+        </div>
+
+        <a href="/proyectos"
+          class="text-sm text-blue-600 font-medium">
+          Ver todos
+        </a>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full text-sm text-left">
+          <thead class="text-xs uppercase text-slate-500 bg-slate-50">
+            <tr>
+              <th class="px-4 py-3">Proyecto</th>
+              <th class="px-4 py-3">Cliente</th>
+              <th class="px-4 py-3">Estado</th>
+              <th class="px-4 py-3">Fecha</th>
+            </tr>
+          </thead>
+
+          <tbody class="divide-y divide-slate-100">
+
+            <tr>
+              <td class="px-4 py-4 font-medium text-slate-700">
+                Diseño residencial
+              </td>
+              <td class="px-4 py-4 text-slate-500">Carlos Martínez</td>
+              <td class="px-4 py-4">
+                <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs">
+                  En ejecución
+                </span>
+              </td>
+              <td class="px-4 py-4 text-slate-500">10/12/2026</td>
+            </tr>
+
+            <tr>
+              <td class="px-4 py-4 font-medium text-slate-700">
+                Remodelación de oficina
+              </td>
+              <td class="px-4 py-4 text-slate-500">Laura Pérez</td>
+              <td class="px-4 py-4">
+                <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full text-xs">
+                  Planificación
+                </span>
+              </td>
+              <td class="px-4 py-4 text-slate-500">08/12/2026</td>
+            </tr>
+
+            <tr>
+              <td class="px-4 py-4 font-medium text-slate-700">
+                Diseño comercial
+              </td>
+              <td class="px-4 py-4 text-slate-500">José Rodríguez</td>
+              <td class="px-4 py-4">
+                <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs">
+                  En revisión
+                </span>
+              </td>
+              <td class="px-4 py-4 text-slate-500">05/12/2026</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ACTIVIDADES -->
+    <div class="bg-white rounded-xl border border-slate-200 p-6">
+
+      <h2 class="text-lg font-semibold text-slate-800">
+        Actividades recientes
+      </h2>
+
+      <p class="text-sm text-slate-500 mt-1 mb-6">
+        Resumen de tareas programadas.
+      </p>
+
+      <div class="space-y-5">
+
+        <div class="border-l-4 border-blue-500 pl-4">
+          <p class="text-sm font-medium text-slate-800">
+            Revisar diseño de interiores
+          </p>
+          <p class="text-xs text-slate-500 mt-1">
+            Proyecto residencial
+          </p>
+          <p class="text-xs text-blue-600 mt-2">
+            Pendiente
+          </p>
+        </div>
+
+        <div class="border-l-4 border-green-500 pl-4">
+          <p class="text-sm font-medium text-slate-800">
+            Selección de materiales
+          </p>
+          <p class="text-xs text-slate-500 mt-1">
+            Proyecto comercial
+          </p>
+          <p class="text-xs text-green-600 mt-2">
+            Completada
+          </p>
+        </div>
+
+        <div class="border-l-4 border-orange-500 pl-4">
+          <p class="text-sm font-medium text-slate-800">
+            Elaboración de presupuesto
+          </p>
+          <p class="text-xs text-slate-500 mt-1">
+            Remodelación de oficina
+          </p>
+          <p class="text-xs text-orange-600 mt-2">
+            En proceso
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+</div>

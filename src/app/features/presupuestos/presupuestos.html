@@ -1,0 +1,164 @@
+<p>presupuestos works!</p>
+
+<div class="space-y-8">
+
+  <!-- ENCABEZADO -->
+  <section class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div>
+      <h1 class="text-2xl font-bold text-slate-800">Gestión de presupuestos</h1>
+      <p class="text-sm text-slate-500 mt-1">
+        Administra las propuestas económicas de los proyectos.
+      </p>
+    </div>
+
+    <button
+      type="button"
+      class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-3 rounded-lg text-sm font-medium">
+      + Nuevo presupuesto
+    </button>
+  </section>
+
+  <!-- INDICADORES -->
+  <section class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-5">
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Total de presupuestos</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">36</h2>
+      <p class="text-xs text-blue-600 mt-2">Presupuestos registrados</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Pendientes</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">12</h2>
+      <p class="text-xs text-orange-600 mt-2">En espera de aprobación</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Aprobados</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">18</h2>
+      <p class="text-xs text-green-600 mt-2">Aceptados por los clientes</p>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-xl p-5">
+      <p class="text-sm text-slate-500">Importe presupuestado</p>
+      <h2 class="text-3xl font-bold text-slate-800 mt-3">RD$ 850K</h2>
+      <p class="text-xs text-slate-500 mt-2">Valor acumulado de ejemplo</p>
+    </div>
+
+  </section>
+
+  <!-- LISTADO -->
+  <section class="bg-white border border-slate-200 rounded-xl">
+
+    <div class="p-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+
+      <div>
+        <h2 class="text-lg font-semibold text-slate-800">
+          Listado de presupuestos
+        </h2>
+        <p class="text-sm text-slate-500 mt-1">
+          Consulta las propuestas económicas registradas.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-3">
+
+        <input
+          type="text"
+          placeholder="Buscar presupuesto..."
+          class="px-4 py-2.5 border border-slate-200 rounded-lg text-sm outline-none focus:border-blue-500"
+        />
+
+        <select
+          class="px-4 py-2.5 border border-slate-200 rounded-lg text-sm text-slate-600 outline-none focus:border-blue-500">
+          <option value="">Todos los estados</option>
+          <option>Pendiente</option>
+          <option>Aprobado</option>
+          <option>Rechazado</option>
+        </select>
+
+      </div>
+
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-left">
+
+        <thead class="bg-slate-50 text-slate-500 text-xs uppercase">
+          <tr>
+            <th class="px-6 py-4">Código</th>
+            <th class="px-6 py-4">Proyecto</th>
+            <th class="px-6 py-4">Cliente</th>
+            <th class="px-6 py-4">Fecha</th>
+            <th class="px-6 py-4">Importe total</th>
+            <th class="px-6 py-4">Estado</th>
+            <th class="px-6 py-4 text-center">Acciones</th>
+          </tr>
+        </thead>
+
+        <tbody class="divide-y divide-slate-100">
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">PRE-001</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Diseño residencial</td>
+            <td class="px-6 py-4 text-slate-600">Carlos Martínez</td>
+            <td class="px-6 py-4 text-slate-600">10/12/2026</td>
+            <td class="px-6 py-4 font-medium text-slate-800">RD$ 125,000.00</td>
+            <td class="px-6 py-4">
+              <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs">
+                Aprobado
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">PRE-002</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Remodelación de oficina</td>
+            <td class="px-6 py-4 text-slate-600">Laura Pérez</td>
+            <td class="px-6 py-4 text-slate-600">08/12/2026</td>
+            <td class="px-6 py-4 font-medium text-slate-800">RD$ 85,000.00</td>
+            <td class="px-6 py-4">
+              <span class="bg-orange-100 text-orange-700 px-3 py-1 rounded-full text-xs">
+                Pendiente
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+          <tr class="hover:bg-slate-50">
+            <td class="px-6 py-4 font-medium text-slate-700">PRE-003</td>
+            <td class="px-6 py-4 font-medium text-slate-800">Diseño comercial</td>
+            <td class="px-6 py-4 text-slate-600">José Rodríguez</td>
+            <td class="px-6 py-4 text-slate-600">05/12/2026</td>
+            <td class="px-6 py-4 font-medium text-slate-800">RD$ 210,000.00</td>
+            <td class="px-6 py-4">
+              <span class="bg-red-100 text-red-700 px-3 py-1 rounded-full text-xs">
+                Rechazado
+              </span>
+            </td>
+            <td class="px-6 py-4 text-center whitespace-nowrap">
+              <button type="button" class="text-blue-600 mr-3">Ver</button>
+              <button type="button" class="text-slate-600">Editar</button>
+            </td>
+          </tr>
+
+        </tbody>
+      </table>
+    </div>
+
+    <div class="px-6 py-4 border-t border-slate-200">
+      <p class="text-xs text-slate-500">
+        Mostrando 3 presupuestos de ejemplo.
+      </p>
+    </div>
+
+  </section>
+
+</div>
